@@ -9,7 +9,6 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.3/Chart.min.js"></script>
-	<script async defer src="https://buttons.github.io/buttons.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.0/clipboard.min.js"></script>
 
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/vis/4.21.0/vis-network.min.js"></script>
@@ -194,7 +193,7 @@
 				<a href="#!" onclick="javascript:$('.sidenav').sidenav('open');"><i class="material-icons white-text">menu</i></a>
 			</div>
 			<div class="col s4">
-				 <a href="#" class="brand-logo"><img src="/static/logo.png" style="max-width:200px;margin-top:8px;"></a>
+				 <a href="#" class="brand-logo"><span style="color:#eee;font-size:22px;font-weight:bold;padding-top:8px;">ScanPulse</span></a>
 			</div>
 		</div>
 
@@ -238,10 +237,6 @@
 				<li><i class="fas fa-exclamation-triangle"></i> <a onclick="javascript:$('html, body').animate({ scrollTop: ($('#{{ i }}').offset().top - 60) }, 1000);" href="#!">{{ i }}</a></li>
 			{% endfor %}
 		{% endif %}
-		<li class="wm_line"><div>social</div></li>
-		<li><i class="fab fa-github" style="font-size:20px;"></i> <a href="">GitHub Project</a></li>
-		<li><i class="fas fa-star"></i> <a href="#!" id="githubstar">1</a></li>
-		<li><i class="fas fa-code-branch"></i> <a href="#!" id="githubfork">1</a></li>
 	</ul>
 </div>
 {% endif %}
@@ -250,17 +245,13 @@
 <ul id="slide-out" class="sidenav">
 	<li><div class="user-view">
 		<div class="background" style="text-align:center;">
-			<img src="/static/logoblack.png" style="max-width:200px;margin-top:20px;">
+			<span style="color:#eee;font-size:20px;font-weight:bold;padding:20px;">ScanPulse</span>
 		</div><br>
 	</div></li>
 	<li><a href="/setscanfile/unset"><i class="material-icons">track_changes</i>Show all Nmap scan</a></li>
 	<li><a href="/"><i class="material-icons">settings_input_antenna</i>Show scan details</a></li>
 
 	<li><div class="divider"></div></li>
-	<li><a class="subheader">Support ScanPulse on GitHub</a></li>
-	<li style="padding-left:30px;margin-top:-20px;"><a class="github-button" href="https://github.com/" data-size="large" data-show-count="true" aria-label="Follow @ on GitHub">Follow @</a></li>
-	<li style="padding-left:30px;margin-top:-20px;"><a class="github-button" href="https://github.com//ScanPulse" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star /ScanPulse on GitHub">Star ScanPulse</a></li>
-	<li style="padding-left:30px;margin-top:-20px;"><a class="github-button" href="https://github.com//ScanPulse/fork" data-icon="octicon-repo-forked" data-size="large" data-show-count="true" aria-label="Fork /ScanPulse on GitHub">Fork ScanPulse</a></li>
 </ul>
 {% endif %}
 
