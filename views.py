@@ -334,7 +334,7 @@ def index(request, filterservice="", filterportid=""):
 		r['auth'] = True
 
 	gitcmd = os.popen('cd /opt/nmapdashboard/nmapreport && git rev-parse --abbrev-ref HEAD')
-	r['webmapver'] = 'ScanPulse '+gitcmd.read()+'<br>This project is for internal use only, <b>DO NOT</b> expose ScanPulse to internet.'
+	r['webmapver'] = 'ScanPulse - Network Scanner. Internal use only.'
 
 	if 'scanfile' in request.session:
 		oo = xmltodict.parse(open('/opt/xml/'+request.session['scanfile'], 'r').read())

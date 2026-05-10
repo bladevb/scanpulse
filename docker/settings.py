@@ -8,7 +8,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # See https://docs.djangoproject.com/en/2.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'generic-notes:_you_should-change_this..._but_scanpulse_should_run_on_localhost_only..._so_no_problem_here.'
+SECRET_KEY = 'scanpulse-a3f8b2c1d4e5967081x9y2z5w7q4r6t8'
 #             ^^^ -> yes, not safe for production. This is the why you shouldn't expose this app on the internet.
 
 
