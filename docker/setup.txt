@@ -1,0 +1,29 @@
+echo ""
+echo " __          __  _     __  __             "
+echo " \ \        / / | |   |  \/  |            "
+echo "  \ \  /\  / /__| |__ | \  / | __ _ _ __  "
+echo "   \ \/  \/ / _ \ '_ \| |\/| |/ _\` | '_ \ "
+echo "    \  /\  /  __/ |_) | |  | | (_| | |_) |"
+echo "     \/  \/ \___|_.__/|_|  |_|\__,_| .__/ "
+echo "                                   | |    "
+echo "                                   |_|    "
+echo ""
+echo -e "\n[+] Starting ScanPulse docker setup"
+echo "[+] Creating required dirs"
+mkdir /tmp/scanpulse 2> /dev/null
+echo "[+] Pull ScanPulse from docker hub"
+docker pull /scanpulse
+echo "[+] Remove old ScanPulse container"
+docker stop scanpulse 2> /dev/null
+docker rm scanpulse 2> /dev/null
+echo "[+] Run ScanPulse container"
+docker run -d --name scanpulse -h scanpulse -p 8000:8000 -v /tmp/scanpulse:/opt/xml /scanpulse
+echo "[+] Configure TimeZone for container"
+docker exec -ti scanpulse bash /root/tzdata.sh
+echo "[+] Restart container"
+docker restart scanpulse
+echo "[+] Done"
+echo -e "\nNow you can point your browser to http://localhost:8000"
+echo "!! DO NOT EXPOSE ScanPulse TO THE INTERNET, BE SMART !!"
+echo "Please, take few seconds to support this project on GitHub"
+echo -e ""
